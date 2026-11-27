@@ -1,5 +1,15 @@
-## Getting Started
 
+Drei wichtige Erkenntnisse aus diesem Code:
+
+• Kein elif wie in Python: Genau wie in C++ schreibst du in Java immer else if.
+• Logik wie in C++: Python nutzt englische Wörter (and, or, not),
+  Java und C++ nutzen die Symbole &&, || und !.
+• Listen (ArrayList): Das Gegenstück zur Python-list oder dem C++-std::vector ist 
+  in Java die ArrayList.
+  Eine Besonderheit in Java: In die spitzen Klammern <...> darf kein kleiner primitiver
+  Typ wie int stehen, sondern immer die ausgeschriebene Wrapper-Klasse Integer (also ArrayList<Integer>).
+
+    
 Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
 
 ## Folder Structure
